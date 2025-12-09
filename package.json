@@ -1,0 +1,35 @@
+{
+  "name": "property-management-ai",
+  "version": "3.0.0",
+  "description": "PropertyHub - AI-Powered Real Estate Management Platform",
+  "author": {
+    "name": "Horla Defi",
+    "email": "developer@propertyhub.com"
+  },
+  "license": "Proprietary",
+  "copyright": "© 2024 Horla Defi. All Rights Reserved.",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "langchain": "^0.0.200",
+    "openai": "^4.0.0",
+    "axios": "^1.6.0",
+    "jsonwebtoken": "^9.0.0",
+    "bcryptjs": "^2.4.3",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.1"
+  }
+}
